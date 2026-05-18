@@ -1,0 +1,61 @@
+{
+  "patient_id": "P001",
+  "name": "张先生",
+  "age": 58,
+  "gender": "男",
+  "visit_date": "2026-05-12",
+  "discharge_date": "2026-05-05",
+  "department": "心内科",
+  "diagnosis": [
+    {
+      "code": "I10",
+      "name": "原发性高血压",
+      "type": "main"
+    },
+    {
+      "code": "E11.9",
+      "name": "2型糖尿病",
+      "type": "secondary"
+    }
+  ],
+  "medication": [
+    {
+      "name": "苯磺酸氨氯地平片",
+      "dosage": "5mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "duration": "长期"
+    },
+    {
+      "name": "二甲双胍片",
+      "dosage": "500mg",
+      "frequency": "每日2次",
+      "route": "口服",
+      "duration": "长期"
+    },
+    {
+      "name": "阿托伐他汀钙片",
+      "dosage": "20mg",
+      "frequency": "每日1次",
+      "route": "口服",
+      "duration": "长期"
+    }
+  ],
+  "allergy": ["青霉素过敏史"],
+  "FollowUpPlan": {
+    "next_follow_up_date": "2026-05-26",
+    "interval_days": 21,
+    "items": [
+      "监测血压，空腹血糖",
+      "低盐低脂糖尿病饮食",
+      "适度运动，每周3-5次，每次30分钟",
+      "定期复查肝肾功能"
+    ]
+  },
+  "key_indicators": {
+    "blood_pressure": "130/85mmHg",
+    "heart_rate": 76,
+    "fasting_blood_glucose": "7.2mmol/L",
+    "weight": "72kg"
+  }
+}

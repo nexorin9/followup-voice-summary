@@ -1,0 +1,52 @@
+[
+  {
+    "role": "follow_up_staff",
+    "content": "您好，请问是张先生吗？我是XX医院随访中心的李护士，想了解一下您出院后的情况。",
+    "timestamp": "00:00"
+  },
+  {
+    "role": "patient",
+    "content": "是的，我是张先生。李护士好，我现在感觉好多了，上周出院后按照医嘱每天按时服药。",
+    "timestamp": "00:15"
+  },
+  {
+    "role": "follow_up_staff",
+    "content": "那太好了！您现在血压控制得怎么样？上次出院的时候医生给您开的降压药有坚持吃吗？",
+    "timestamp": "00:30"
+  },
+  {
+    "role": "patient",
+    "content": "血压还行，我每天早上量大概130左右。降压药我每天吃一次，就是那个什么来着...二甲双胍，对，二甲双胍。",
+    "timestamp": "00:50"
+  },
+  {
+    "role": "follow_up_staff",
+    "content": "好的，我记录一下。另外我想问一下，您有没有觉得哪里不舒服？比如胸闷、气短、或者下肢水肿这些症状？",
+    "timestamp": "01:10"
+  },
+  {
+    "role": "patient",
+    "content": "没有明显的不舒服，就是有时候爬楼梯会觉得有点累，但歇一会儿就好了。",
+    "timestamp": "01:25"
+  },
+  {
+    "role": "follow_up_staff",
+    "content": "了解了。您最近有没有测量血糖？空腹血糖和餐后血糖大概是多少？",
+    "timestamp": "01:40"
+  },
+  {
+    "role": "patient",
+    "content": "上周测过一次空腹血糖，是7.8，餐后没测。",
+    "timestamp": "01:55"
+  },
+  {
+    "role": "follow_up_staff",
+    "content": "好的，张先生，您的随访情况我这边记录好了。建议您继续按时服药，下周一来医院复查，我们再看一下您的血压和血糖控制情况。还有什么要问的吗？",
+    "timestamp": "02:15"
+  },
+  {
+    "role": "patient",
+    "content": "没有了，谢谢李护士。",
+    "timestamp": "02:25"
+  }
+]

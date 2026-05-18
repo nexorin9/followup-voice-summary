@@ -1,0 +1,46 @@
+
+## 2026-05-19 - Task 4: 实现口径差检测引擎（Python，非平凡核心）
+
+### What was done:
+- 核心模块已完成实现：
+  - caliberDetector.py：比较followupSummary与emrSummary的关键字段（诊断、用药、主诉、警示）
+  - diffClassifier.py：将差异分类为表述差异、数值差异、遗漏差异、多出差异
+  - caliberNoteGenerator.py：为每条差异生成说明文字，供随访员理解
+  - __init__.py：暴露 detect(followupSummary, emrSummary) -> caliberDiffList
+- 测试通过：6个测试用例全部通过
+  - 诊断遗漏检测：EMR有2型糖尿病但随访小结未提及
+  - 用药剂量差异检测：二甲双胍500mg vs 850mg
+  - 警示信息遗漏检测：头孢过敏遗漏
+  - 差异分类正确性：高/中/低 severity 评估
+  - 一致性验证：无差异时返回空列表
+
+### Testing:
+- jest tests/caliber.test.js：6 passed
+- 测试覆盖：诊断比较、用药比较、主诉表述、警示信息
+- jest.config.js 修复：injectGlobals: false → true（解决 describe not defined）
+
+### Notes:
+- task.json 已标记 passes: true
+- jest.config.js 修改：injectGlobals 需为 true 才能使用 jest 全局 describe/it
+
+
+## 2026-05-19 - Task 20: 实现Docker化部署配置
+
+### What was done:
+- 创建 `Dockerfile`：Node.js + Python 多阶段构建（node:18-alpine + python:3.11-slim）
+- 创建 `docker-compose.yml`：服务编排，包含端口映射、环境变量、数据卷挂载、健康检查
+- 创建 `.dockerignore`：排除 node_modules、output、data、logs、__pycache__、.env 等
+- 创建 `scripts/start.sh`：启动脚本（检查环境、加载.env、启动node服务）
+- 创建 `scripts/stop.sh`：停止脚本（查找并杀死node进程）
+
+### Testing:
+- Dockerfile 语法验证通过
+- docker-compose.yml 格式正确
+- .dockerignore 正确排除不必要文件
+- scripts/ 目录包含 start.sh 和 stop.sh（可执行权限）
+
+### Notes:
+- task.json 已标记 passes: true
+- 多阶段构建减少最终镜像大小
+- 健康检查确保服务可用性
+- 数据卷挂载保证日志和输出持久化

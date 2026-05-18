@@ -1,0 +1,48 @@
+{
+  "patient_id": "P001",
+  "follow_up_date": "2026-05-19",
+  "chief_complaint": "高血压、2型糖尿病出院后随访，规律服药，血压控制尚可。",
+  "content_summary": "患者出院后规律服用降压药及二甲双胍，血压晨起测量约130/85mmHg，无胸闷气短，爬楼梯轻度乏力可缓解。空腹血糖7.8mmol/L，无其他不适主诉。",
+  "current_medication": [
+    {
+      "name": "二甲双胍",
+      "dosage": "每日1次（患者自述）",
+      "prescribed_dosage": "500mg 每日2次"
+    },
+    {
+      "name": "苯磺酸氨氯地平片",
+      "dosage": "5mg 每日1次",
+      "prescribed_dosage": "5mg 每日1次"
+    }
+  ],
+  "next_plan": "1. 继续当前降压药方案；2. 二甲双胍剂量调整为每日2次，每次500mg；3. 下周门诊复查血压、血糖、肝肾功能；4. 低盐低脂糖尿病饮食；5. 适度运动。",
+  "alerts": [
+    {
+      "type": "omission",
+      "description": "EMR记录'2型糖尿病'，随访中未主动提及，可能存在认知偏差",
+      "severity": "medium"
+    },
+    {
+      "type": "value_mismatch",
+      "description": "二甲双胍剂量：EMR 500mg bid vs 患者自述 每日1次（剂量不明确），存在用药依从性问题",
+      "severity": "high"
+    }
+  ],
+  "caliber_diff": [
+    {
+      "type": "omission",
+      "field": "diagnosis",
+      "emr_value": "2型糖尿病",
+      "followup_value": "未明确提及",
+      "note": "【中优先级】建议随访员确认患者是否知晓自己患有糖尿病"
+    },
+    {
+      "type": "value_mismatch",
+      "field": "medication.dosage",
+      "emr_value": "二甲双胍 500mg 每日2次",
+      "followup_value": "二甲双胍 每日1次（剂量不明）",
+      "note": "【高优先级】用药剂量与医嘱不符，请核实原因后调整"
+    }
+  ],
+  "verification_status": "pending"
+}
